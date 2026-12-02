@@ -7,6 +7,9 @@
   <meta name="description" content="Yostin Vargas, Full-Stack Engineer in Santiago, Chile. 10+ years building web apps, mobile apps and backend integrations for B2B e-commerce and logistics.">
   <link rel="icon" href="img/logo.png">
   <link rel="canonical" href="https://yostin.cl/">
+  <link rel="alternate" hreflang="en" href="https://yostin.cl/">
+  <link rel="alternate" hreflang="es" href="https://yostin.cl/es/">
+  <link rel="alternate" hreflang="x-default" href="https://yostin.cl/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yostin.cl/">
   <meta property="og:title" content="Yostin Vargas — Senior Full-Stack Engineer">
@@ -31,6 +34,12 @@
     }
     main { width: 100%; max-width: 52rem; }
     header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    main { position: relative; }
+    .lang { position: absolute; top: 0; right: 0; font-size: .85rem; color: var(--muted); }
+    .lang a { color: var(--accent); text-decoration: none; }
+    .lang a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .lang [aria-current] { color: var(--fg); font-weight: 600; }
+    @media (max-width: 600px) { .lang { position: static; text-align: right; margin-bottom: 1rem; } header { flex-direction: column; align-items: flex-start; gap: 1rem; } }
     .quick { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .9rem; margin-bottom: 1rem; }
     .quick a { color: var(--accent); text-decoration: none; }
     .quick a::before { content: "→ "; color: var(--muted); }
@@ -87,6 +96,7 @@
 </head>
 <body>
   <main>
+    <nav class="lang" aria-label="Language"><span aria-current="page">en</span> / <a href="/es/" hreflang="es" lang="es">es</a></nav>
     <header>
       <pre class="ascii" aria-hidden="true">                 <i>····</i>
               <i>·░░░░░░░░·</i>
